@@ -1,19 +1,6 @@
 # temperature-
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Temperature Converter Using C
 
 ## Project Description
